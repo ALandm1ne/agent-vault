@@ -1,0 +1,31 @@
+{
+  "id": "generic",
+  "name": "通用高校预设 (Generic University)",
+  "description": "跨高校通用预设：保留完整的本地知识库结构、DDL 追踪、交互式自学与课件去重工作流，无特定学校教务/录播绑定。",
+  "timetable_portal_url": "",
+  "timetable_export_guide": "可手动输入本学期课程列表，或跳过建档并日后按需补充",
+  "yanhekit_repo": "https://github.com/windlandneko/yanhekit",
+  "yanhekit_commit": "e736c1e7665f9e78520e70190c1a215ee74cf9bc",
+  "core_skills": [
+    "vault-ddl",
+    "vault-homework-organize",
+    "vault-interactive-tutor",
+    "vault-resource-archive"
+  ],
+  "default_optional_skills": [
+    "vault-slide-archive"
+  ],
+  "channels": [
+    { "id": "lms", "label": "校内教务 / 课程平台", "url": "" },
+    { "id": "mooc", "label": "线上 MOOC / SPOC", "url": "" },
+    { "id": "group", "label": "课程群通知", "url": "" },
+    { "id": "paper", "label": "线下纸质 / 课堂提交", "url": "" }
+  ],
+  "periods": [
+    { "slot": "第1节-第2节", "block": "上午第1大节" },
+    { "slot": "第3节-第4节", "block": "上午第2大节" },
+    { "slot": "第5节-第6节", "block": "下午第1大节" },
+    { "slot": "第7节-第8节", "block": "下午第2大节" },
+    { "slot": "第9节-第10节", "block": "晚上大节" }
+  ]
+}

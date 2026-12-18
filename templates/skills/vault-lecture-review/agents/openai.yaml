@@ -1,0 +1,7 @@
+interface:
+  display_name: "Vault Lecture Review"
+  short_description: "按需调用 YanheKit 完整功能获取和处理课堂材料，核对来源并保留时间依据"
+  default_prompt: "使用 $vault-lecture-review 按当前任务选择 YanheKit 所需功能，复用已有材料并保留时间依据；正式课件审核归档配合课件技能。"
+
+policy:
+  allow_implicit_invocation: true

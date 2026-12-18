@@ -1,0 +1,3 @@
+[submodule "vendor/yanhekit"]
+	path = vendor/yanhekit
+	url = https://github.com/windlandneko/yanhekit

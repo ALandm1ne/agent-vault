@@ -1,0 +1,30 @@
+---
+vault_index: true
+---
+
+# {{COURSE_NAME}} 课程索引
+
+　　课程学习状态与当前停点见 [[{{COURSE_REL_DIR}}/AGENTS.md|当前状态与课程指令]]。
+
+## 课程信息
+
+| 字段 | 值 |
+|:---|:---|
+| 课程名称 | {{COURSE_NAME}} |
+| 课程代码 | {{COURSE_CODE}} |
+| 授课教师 | {{TEACHER}} |
+| 上课周次与时段 | {{SCHEDULE_SUMMARY}} |
+| 所属学期 | {{SEMESTER}} |
+
+## 课件任务信息提取状态
+
+| 来源版本 | 状态 | 最近核查 | 备注 |
+|:---|:---|:---|:---|
+| （尚未导入课件） | 未提取 | — | 导入首讲课件或字幕后按来源版本登记 |
+
+## 课程子目录
+
+<!-- nav:folder Slides/ -->
+<!-- nav:folder Homework/ -->
+
+　　只预建 `Slides/` 与 `Homework/`。出现课程资料时再建 `Attachments/Course-Info/` 并补导航声明。共享偏好见 `.agents/vault-config.json`，本机路径见 `.agents/vault-local.json`。

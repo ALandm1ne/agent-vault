@@ -1,0 +1,3 @@
+interface:
+  display_name: "Vault Resource Archive 通用资源归档"
+  short_description: "归档通用附件并修复引用，核实原件、来源与依赖后再清理下载副本"

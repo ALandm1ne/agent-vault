@@ -1,0 +1,11 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.trash/
+__pycache__/
+*.pyc
+*.pyo
+.tmp*/
+.DS_Store
+Thumbs.db
+/.agents/vault-local.json

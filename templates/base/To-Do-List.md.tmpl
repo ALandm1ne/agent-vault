@@ -1,0 +1,50 @@
+　　本学期为 **{{SEMESTER}}**（教学第 1 周起点：**{{WEEK1_MONDAY}}**，周一）。
+
+## 截止日期（DDL）速览
+
+<!-- ddl:begin -->
+<!-- ddl:end -->
+
+> [!info]- AI 维护约定
+> - **课表入口**：查上课时间、教室或推算「下次课前」时读 [[Academic/Course-Planning/{{SEMESTER}}/Semester Timetable {{SEMESTER}} 本学期主课表|本学期主课表]]，留意周次与调停课；默认折叠，不在正文展开。
+> - **正文与折叠区分层**：面向 AI 的规则和各课任务详情、提交记录、来源证据统一折叠在 `<!-- agent-maintained:begin -->` 至 `<!-- agent-maintained:end -->` 内。顶部速览只留给人看的截止时间、渠道和 1–2 句简短 `提醒`；详细追溯链与推算依据写进任务块的 `详情` 字段。
+> - **确认作业**：每项作业附「确认作业：……」，规则见[[Engineering/Tools/Vault-Management/Vault Maintenance 知识库维护#确认作业与来源核查|确认作业与来源核查]]。
+> - **任务粒度与生成**：一次作业一个任务块；复选框只管内容是否写完，各渠道提交分开记；`[x]` 且全部渠道已提交（或 `无需另交`）才退出速览。结构与生成器用法见[[Engineering/Tools/Vault-Management/Vault Maintenance 知识库维护#任务块与生成器|任务块与生成器]]。
+> - **学习进度**：课程 `AGENTS.md` 是学习状态的权威记录，**归档、示范或讲解不等于掌握**。
+
+## 课程总览
+
+{{COURSE_OVERVIEW_TABLE}}
+
+## DDL 维护列表
+
+> [!info]- 核查入口与维护流程
+> 　　适用范围为 **{{SEMESTER}} 学期、本人的已选课程**。核查日期仅表示所列页面与材料的实际查看，不代表已实时查看课程平台。
+>
+> | 来源／适用范围 | 入口与检查内容 | 最近核查、证据与未覆盖范围 |
+> |:---|:---|:---|
+> | Vault 初始化配置 <!-- source:vault-onboarding --> | 本地 [[AGENTS.md\|全库规范]]、[[Academic/Course-Planning/{{SEMESTER}}/Semester Timetable {{SEMESTER}} 本学期主课表\|本学期主课表]] 及各课程发布平台入口 | **初始化生成：{{TODAY}}**。用于首次配置 Obsidian 推荐插件（`Advanced URI`、`Git`）并逐门补齐课程作业发布与提交渠道；未实时访问课程平台。 |
+
+## 自学进度简表
+
+| 课程 | 课堂到 | 自学到 | 落后讲数 | 状态入口 |
+|:---|:---|:---|:---|:---|
+{{PROGRESS_TABLE}}
+
+<!-- agent-maintained:begin -->
+> [!info]- 课程任务详情、提交记录与来源证据（Agent 自维护）
+>
+> 　　包含各课程的作业与报告任务、完成与各渠道提交状态及来源证据。由 Agent 维护，默认折叠。
+>
+> ### Vault 初始化
+>
+> <!-- task:vault-onboarding-check -->
+>
+> - [ ] **安装 Obsidian 推荐插件（Advanced URI、Git）并补全各课程作业渠道**
+>   - 截止：待确认
+>   - 提交：无需另交
+>   - 提醒：确认作业：本库初始化清单与各课程平台/群公告；建议用 Obsidian 打开本库启用 Advanced URI 与 Git 插件（如需远程同步务必设为私有仓库），并核对本学期各门课程的作业发布入口。
+>   - 详情：初始化日期 {{TODAY}}；完成后勾选本项并运行 `python -B .agents/scripts/todo_ddl.py --write` 即可移出速览。
+> <!-- sources: vault-onboarding -->
+> <!-- /task -->
+{{COURSE_TASK_SECTIONS}}<!-- agent-maintained:end -->

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Vault DDL 课程待办"
+  short_description: "查询课程截止日期与作业来源，按证据更新提交状态或整理指定教学周的待办"

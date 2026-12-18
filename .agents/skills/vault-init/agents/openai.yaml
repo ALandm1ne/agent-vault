@@ -1,0 +1,2 @@
+name: vault-init
+description: 交互式引导用户从零配置并生成个人 Obsidian + AI Agent 知识库（Agent Vault），含欢迎与隐私提示、目录规划、功能多选、视觉审核模型配置、BIT 课表导入与入门用法教程。

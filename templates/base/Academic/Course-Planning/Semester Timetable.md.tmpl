@@ -1,0 +1,20 @@
+# Semester Timetable {{SEMESTER}} 本学期主课表
+
+　　适用学期：**{{SEMESTER}}**；教学第 1 周起点：**{{WEEK1_MONDAY}}（周一）**；预设：**{{PRESET_NAME}}**。供查上课时间、教室与推算「下周首课前」默认 DDL 使用。{{TIMETABLE_NOTES}}
+
+## 教学周历基准
+
+- 第 1 周周一：`{{WEEK1_MONDAY}}`
+- 换算公式：`教学周 = floor((日期 − {{WEEK1_MONDAY}}) / 7天) + 1`（周一至周日）
+
+## 每周固定排课
+
+{{SCHEDULE_TABLE}}
+
+## 上课时间暂未确定的课程
+
+{{UNDETERMINED_SECTION}}
+
+## 调课与停课记录
+
+{{ADJUSTMENTS_SECTION}}

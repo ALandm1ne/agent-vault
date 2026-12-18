@@ -1,0 +1,49 @@
+# AGENTS.md
+
+## 知识库结构与读取
+
+　　全库按「领域 → 学科 → 专题」分层，文件放到最深一层合适的目录。顶层空目录只预建 `Inbox/` 收纳待整理材料。`Academic/`、`Engineering/` 已有索引或规范。`Essays/`（随笔）、`Readings/`、`Personal/`、`System/` 和 `Media/_unused/` 按需创建并更新 [[Home.md]]。每门课程预建 `Slides/` 和 `Homework/`，`Attachments/Course-Info/` 按需创建。
+
+　　动手前先读目标目录的规则和当前索引；先搜文件名和标题，再查正文，跨领域或找不到归属时再查 Home。下结论和改状态必须依据原始材料、页码或来源记录，不得把旧摘要或「没搜到」当成事实。学期、启用技能和共享偏好见 `.agents/vault-config.json`。外部路径和模型见本机 `.agents/vault-local.json`，换机后重新配置。
+
+## 授权边界
+
+- **课程平台**：除非用户当次明确要求代操作，课程网站一律由用户自行查看或下载。需要平台信息时，列出要看的页面、截图字段或附件清单，等待期间先做本地工作。「全部更新」不改变这条分工。记录时写明依据的是哪天的用户截图及可见范围，禁止冒充实时查过平台。
+- **隐私与同步**：本库包含个人课表、作业、成绩与笔记等敏感信息，请妥善保管并**切勿将本仓库在 GitHub 等平台设为公开（Public）**。
+
+## 交互与教学
+
+- 默认用中文，直接、清楚，必要时说明前提。数学、物理、计算机术语首次出现时标中英双语（自学辅导时只对核心新术语按需标注）。用户要可复制 Markdown、代码或完整题解时一次给全，不省略关键步骤。
+- 对话里的公式用 `\(...\)` 和 `\[...\]`；写入 Obsidian 笔记用 `$...$` 和 `$$...$$`（块级 `$$` 各占一行且前后空行，行内公式不跨行）。需要渲染的公式不放代码块，展示源码时再按目标格式写。
+
+### 课程进度索引与按需读取
+
+　　开展自学、续学、概念答疑或复习前，先读[教学开关](.agents/skills/vault-interactive-tutor/settings.yaml)；开启时按[教学技能](.agents/skills/vault-interactive-tutor/SKILL.md)执行。无论开关是否打开，课程辅导都先读 [Academic 学习规则](Academic/AGENTS.md) 和对应课程入口，对照课件与字幕确认范围，从当前停点继续。**讲过不等于学会**；只做归档或改 DDL 时，不要读取学习历史。
+
+| 课程 | 课程入口 |
+|:---|:---|
+{{COURSE_TABLE}}
+
+### 教学周计算
+
+　　本学期（**{{SEMESTER}}**）以 **{{WEEK1_MONDAY}}（周一）** 为第 1 周起点，周一到周日为一周，周数按 `floor((日期 − {{WEEK1_MONDAY}}) / 7天) + 1` 计算。作业批次按教学周记；实验周和 MOOC/SPOC 平台周按各自周历单独记录，不假设固定偏移。
+
+## 笔记约定
+
+- **命名与排版**：文件夹用英文，`_` 前缀表示归档或停用；笔记和附件优先用 `English 中文`，论文加 `(Paper)`（`Essays/` 里的随笔按 `YYYY-MM-DD 简单中文名.md` 命名，不要求双语名，也不用逐篇挂索引）。Obsidian 正文段首空两个全角空格，不用 Tab 或半角空格，以阅读模式显示为准。
+- **更新记录**：过时内容直接改写，不在文末叠加修补说明，也不把编辑过程写进正文；保留对象、来源、核查日期/方式及未确认项。
+- **各类信息归属**：当前学习状态写在课程 `AGENTS.md`；重要错题和推导记入专题或作业笔记；待办与各渠道提交状态统一记在 [[To-Do-List]]；课程长期事务记在课程 `须知.md`（文字在前、图片在后，截图放 `Attachments/Course-Info/`，待办里链到须知）。归档文件不改变完成或提交状态。
+- **索引维护**：新增独立笔记或材料集合时，更新最深一层合适的索引；普通配套文件补好必要链接即可。Home 只放稳定的主入口。
+
+## 按任务读取
+
+　　只读命中当前任务的入口；本库技能均在 `.agents/skills/`。纯讲题、查资料或改状态时不顺手归档；本库技能不修改用户级技能或其他库的规则。
+
+| 触发条件 | 必读入口与硬边界 |
+|:---|:---|
+| 只问有什么 DDL / 还要交什么 | [vault-ddl](.agents/skills/vault-ddl/SKILL.md)（只读查询）。每项附「确认作业：……」，禁止改动待办。 |
+| 登记、修改 DDL 或提交状态，或按周整理待办 | 先读 [[To-Do-List#DDL 维护列表\|DDL 维护列表]]，再按 [vault-ddl](.agents/skills/vault-ddl/SKILL.md) 更新。写完不等于已提交。 |
+| 查上课时间、教室、空闲时段或推算「下次课前」 | [[Academic/Course-Planning/{{SEMESTER}}/Semester Timetable {{SEMESTER}} 本学期主课表\|本学期主课表]]；先核周历和调停课。 |
+{{OPTIONAL_TASK_ROWS}}| 新建、归档或统一命名作业笔记与附件 | [vault-homework-organize](.agents/skills/vault-homework-organize/SKILL.md)；同名批次先核来源，不凭前缀合并。 |
+| 归档/移动通用附件，或查可回收 Downloads | [vault-resource-archive](.agents/skills/vault-resource-archive/SKILL.md)；专属材料走对应专门技能。 |
+| 改索引、移动目录或维护共享文件 | [[Engineering/Tools/Vault-Management/Vault Maintenance 知识库维护#按变化维护\|按变化维护]]；共享文件保存前重读合并。结构或导航有变必须跑 `.agents/scripts/vault_audit.py`。 |

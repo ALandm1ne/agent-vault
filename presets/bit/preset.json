@@ -1,0 +1,34 @@
+{
+  "id": "bit",
+  "name": "北京理工大学 (BIT)",
+  "description": "北京理工大学默认预设：支持由 AI 整理的结构化课表、延河课堂 / 新乐学 / 中国大学 MOOC / 头歌等课程渠道，以及 13 节次排课表。",
+  "timetable_portal_url": "https://jxzxehall.bit.edu.cn/",
+  "timetable_export_guide": "北理工本硕博一体化教学系统 - 我的课表（本研） - 打印 - 导出Excel",
+  "yanhekit_repo": "https://github.com/windlandneko/yanhekit",
+  "yanhekit_commit": "e736c1e7665f9e78520e70190c1a215ee74cf9bc",
+  "core_skills": [
+    "vault-ddl",
+    "vault-homework-organize",
+    "vault-interactive-tutor",
+    "vault-resource-archive"
+  ],
+  "default_optional_skills": [
+    "vault-lecture-review",
+    "vault-slide-archive"
+  ],
+  "channels": [
+    { "id": "lexue", "label": "乐学 / 新乐学", "url": "https://zy-eclass.bit.edu.cn/" },
+    { "id": "yanhekt", "label": "延河课堂", "url": "https://www.yanhekt.cn/" },
+    { "id": "icourse", "label": "中国大学 MOOC / SPOC", "url": "https://www.icourse163.org/" },
+    { "id": "educoder", "label": "头歌 (Educoder)", "url": "https://www.educoder.net/" },
+    { "id": "group", "label": "微信 / QQ / 钉钉课程群", "url": "" },
+    { "id": "paper", "label": "线下纸质 / 课堂提交", "url": "" }
+  ],
+  "periods": [
+    { "slot": "第1节-第2节", "block": "上午第1大节" },
+    { "slot": "第3节-第5节", "block": "上午第2大节" },
+    { "slot": "第6节-第7节", "block": "下午第1大节" },
+    { "slot": "第8节-第10节", "block": "下午第2大节" },
+    { "slot": "第11节-第13节", "block": "晚上大节" }
+  ]
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.tmp*/
+.DS_Store
+Thumbs.db
+*.local.json
+*.xlsx
+*.xls
+*.tmp
+*.log
+*.bak
+/config.json
+/debug*.json
+/timetable*.json
