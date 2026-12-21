@@ -1,5 +1,7 @@
 # agent-vault
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 > 从零搭建面向大学生的 **Obsidian + AI Agent 个人学习知识库（Agent Vault）**，安装向导已适配北京理工大学（BIT）。
 
 ## 这是什么？为什么要做它？
@@ -126,3 +128,9 @@ python -B installer/bootstrap.py --config 'D:/Study/setup.local.json'
 1. **自定义文档与报告排版偏好**：你随时可以让 Agent 添加自己的“Word 文档制作偏好”“实验报告编写偏好”等，让 Agent 按你的字体、风格与公式排版习惯出稿以减少“Made by AI 的味道”。
 2. **为课程建立专属 Skill**：你可以仿照 `.agents/skills/` 里的现有技能，给高频课程或实验课写专属技能（例如自己做一个「实验报告 skill」，用来核对原始数据、拟合绘图和排版打印件）。
 3. **后期防仓库膨胀与多端同步思路（进阶可选）**：日常笔记和作业直接用私有 Git 仓库即可，初期无需折腾；如果后续存入了大量教材、课程包或大体积附件导致 Git 仓库变大，可以按需让 Agent 帮你把 `Inbox/` 设为本地暂存不进 Git，并搭建「Git 管纯文本 + 加密对象存储（如 `rclone crypt` + Cloudflare R2 等）管大文件 + `pre-commit` 大文件拦截钩子」的双轨同步方案。
+
+---
+
+## 许可协议
+
+本仓库原创内容采用 [MITNC-1.0](./LICENSE)（`LicenseRef-MITNC-1.0`）协议。`vendor/` 下的第三方子模块保留其原有协议。
